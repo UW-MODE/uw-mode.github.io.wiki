@@ -35,10 +35,12 @@ The pull request allows other members to see what changes have been made before 
 #### Additional Details
 
 Behind the scenes, there is one additional step in updating content to the live Website. 
-After ``source`` changes are merged in, someone must update the ``master`` branch (the master branch is what's hosted by GitHub and public).
+After ``source`` changes are merged in, one must update the ``master`` branch (the master branch is what's hosted by GitHub and public).
 
 Updating the ``master`` branch requires using Jekyll to build the website's ``<html>`` files.
-Currently there is a ``Rakefile`` (Ruby makefile) to automate update the ``master`` branch by running ``rake deploy`` from the ``source`` branch. 
+The script ``deploy_to_master.sh`` (called from the ``source`` branch) will execute a Rakefile to update the master branch.
+This will copy the ``/_site`` folder of the ``source`` branch to ``master``.
+
 
 
 ### Building a Local Copy of the Website
