@@ -89,6 +89,7 @@ See [Jekyll Scholar](https://github.com/inukshuk/jekyll-scholar) for more tips.
 ### How to add a Project
 - Add a new markdown to describe your project, see example in projects/sgmcmc.md
 - Edit markdown in projects/index.md to add an description, and link to your project
+- Add images from your paper/poster when possible, note that markdown can easily insert images. You can host image in the image folder and reference them with relative location.
 
 ### How to add a Blog Post
 To do
