@@ -19,11 +19,11 @@ All changes should be made in the ``source`` branch.
 A step by step guide to forking repositories and making pull requests can be found on GitHub Help at [fork-a-repo](https://help.github.com/articles/fork-a-repo/). 
 Read the help page first, then read the steps below.
 
-For small changes, you can make changes and edits to your forked repository through your browser.
+* For small changes, you can make changes and edits to your forked repository through your browser.
 
-For larger changes and to preview changes to the website, you can clone your fork and make local changes and commits to ``source`` branch. 
+* For larger changes and to preview changes to the website, you can clone your fork and make local changes and commits to ``source`` branch. 
 (You should be on the ``source`` branch by default, but double check).
-To preview changes to the website by building the ``source`` branch locally using Jekyll (see below).
+To preview changes to the website by building the ``source`` branch locally using Jekyll (see [below](#building-a-local-copy-of-the-website)).
 
 After completing your edits, the final step is to make a pull request for the ``source`` branch.
 Before making the pull request, make sure to check that your forked repository is in sync with the original (see [synching-a-fork](https://help.github.com/articles/syncing-a-fork/) ).
@@ -45,6 +45,8 @@ After ``source`` changes are merged in, someone must update the ``master`` branc
 Updating the ``master`` branch requires using Jekyll to build the website's ``<html>`` files.
 The script ``deploy_to_master.sh`` (called from the ``source`` branch) will execute a Rakefile to update the master branch.
 This will copy the ``/_site`` folder of the ``source`` branch to ``master``.
+
+**Remember: Changes to ``master`` affect the live website**
 
 ### Building a Local Copy of the Website
 This section describes how to build a local copy of the website using Jekyll. 
