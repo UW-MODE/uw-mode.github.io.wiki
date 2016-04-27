@@ -14,34 +14,37 @@ The ``master`` repo maintains the actual ``<html>`` files that are built by Jeky
 
 ### Adding Content to the Website
 To add content to the website, you must "fork" the [website repository](https://github.com/UW-MODE/uw-mode.github.io/) and make a "pull request".
+All changes should be made in the ``source`` branch.
 
 A step by step guide to forking repositories and making pull requests can be found on GitHub Help at [fork-a-repo](https://help.github.com/articles/fork-a-repo/). 
 Read the help page first, then read the steps below.
 
 For small changes, you can make changes and edits to your forked repository through your browser.
 
-For large changes and to preview changes to the website, you can clone your fork and make local changes and commits to ``source`` branch. 
+For larger changes and to preview changes to the website, you can clone your fork and make local changes and commits to ``source`` branch. 
 (You should be on the ``source`` branch by default, but double check).
 To preview changes to the website by building the ``source`` branch locally using Jekyll (see below).
 
-After completing your edits, the final step is to make a pull request.
+After completing your edits, the final step is to make a pull request for the ``source`` branch.
 Before making the pull request, make sure to check that your forked repository is in sync with the original (see [synching-a-fork](https://help.github.com/articles/syncing-a-fork/) ).
 To keep your forked repository in sync, make sure to add the original repository as ``upstream``.
-Then call ``git merge upstream/source`` from the source branch to pull changes.
+Then call ``git merge upstream/source`` from the ``source`` branch to pull changes.
 
 Finally to make the pull request, push your local changes to your forked repository ``git push origin source``, then follow the steps of [using-pull-requests](https://help.github.com/articles/using-pull-requests/) in your browser. 
+You should only be making pull requests on the ``source`` branch.
 The pull request allows other members to see what changes have been made before it goes public.  
 
-#### Additional Details
+#### Approving pull requests
 
-Behind the scenes, there is one additional step in updating content to the live Website. 
-After ``source`` changes are merged in, one must update the ``master`` branch (the master branch is what's hosted by GitHub and public).
+After a pull request is made, someone with Jekyll must verify there are no errors, by building the proposed site locally.
+If everything checks out, then approve the pull request.
+
+There is one additional step in updating content to the live Website. 
+After ``source`` changes are merged in, someone must update the ``master`` branch (the master branch is what's hosted by GitHub and public).
 
 Updating the ``master`` branch requires using Jekyll to build the website's ``<html>`` files.
 The script ``deploy_to_master.sh`` (called from the ``source`` branch) will execute a Rakefile to update the master branch.
 This will copy the ``/_site`` folder of the ``source`` branch to ``master``.
-
-
 
 ### Building a Local Copy of the Website
 This section describes how to build a local copy of the website using Jekyll. 
