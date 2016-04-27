@@ -87,9 +87,8 @@ Layout of the publications page is controlled by ``publications/index.md``.
 See [Jekyll Scholar](https://github.com/inukshuk/jekyll-scholar) for more tips.
 
 ### How to add a Project
-
-- Edit markdown in projects/index.md to add an description to your project
 - Add a new markdown to describe your project, see example in projects/sgmcmc.md
+- Edit markdown in projects/index.md to add an description, and link to your project
 
 ### How to add a Blog Post
 To do
