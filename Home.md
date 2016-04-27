@@ -78,6 +78,7 @@ Add the bibtex of your publication to ``_bibliography/pubs.bib`` (make sure you 
 Then either:
   - Add a hyperlink to a pdf copy of the publication using the ``link`` field in the bibtex.
   - Add a pdf copy of the publication to the ``pdf/`` folder with the name ``[bibtexkey].pdf``, where ``[bibtexkey]`` is the key used in bibtex (e.g. ``fox09nonparametric.pdf``).
+  - If you want to add link to your code, Add a hyperlink to a your code using the ``code`` field in the bibtex. 
 
 #### Advanced Details
 We use the Jekyll Scholar plugin to manage and build our publications page. 
@@ -86,8 +87,9 @@ Layout of the publications page is controlled by ``publications/index.md``.
 See [Jekyll Scholar](https://github.com/inukshuk/jekyll-scholar) for more tips.
 
 ### How to add a Project
-To do
 
+- Edit markdown in projects/index.md to add an description to your project
+- Add a new markdown to describe your project, see example in projects/sgmcmc.md
 
 ### How to add a Blog Post
 To do
