@@ -52,6 +52,16 @@ This will copy the ``/_site`` folder of the ``source`` branch to ``master``.
 This section describes how to build a local copy of the website using Jekyll. 
 
 First clone the repository to your machine. 
+
+#### Using Bundler (preferred)
+
+````
+gem install bundler
+bundle install
+bundle exec jekyll serve
+````
+
+#### Using Jekyll
 Then follow the instructions [here](https://help.github.com/articles/using-jekyll-with-pages/) to setup Jekyll for GitHubPages. 
 This may involve installing Ruby. 
 
