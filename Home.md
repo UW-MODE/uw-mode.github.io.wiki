@@ -52,18 +52,14 @@ This will copy the ``/_site`` folder of the ``source`` branch to ``master``.
 This section describes how to build a local copy of the website using Jekyll. 
 
 First clone the repository to your machine. 
-
-#### Using Bundler (preferred)
-
-````
-gem install bundler
-bundle install
-bundle exec jekyll serve
-````
+```
+git clone https://github.com/UW-MODE/uw-mode.github.io.git
+```
 
 #### Using Jekyll
-Then follow the instructions [here](https://help.github.com/articles/using-jekyll-with-pages/) to setup Jekyll for GitHubPages. 
-This may involve installing Ruby. 
+Then follow the instructions [here](https://jekyllrb.com/docs/installation/) to setup Jekyll (Linux/Unix/MacOS only). A requirement is installing Ruby 2.0+ (and maybe bundler and rake).
+To install jekyll plugins, see [link](https://jekyllrb.com/docs/plugins/).
+ 
 
 To build a local copy of the website, call ``jekyll serve`` (in the ``source`` branch) and open a browser to [http://localhost:4000/](http://localhost:4000/). If you receive errors make sure you have run ``bundle install`` first. If the errors persist try using the command ``bundle exec jekyll serve``.
 
@@ -118,7 +114,7 @@ Involves using the liquid tags.
 See [Jekyll Scholar](https://github.com/inukshuk/jekyll-scholar) for more tips.
 
 ### Useful References
-The website is hosted by GitHub. For more details on GitHub Pages see [Link](https://help.github.com/categories/github-pages-basics/) and Jekyll (the backend software that runs it) [Link](http://jekyllrb.com/docs/home/).
+The website is hosted by GitHub. For more details on GitHub Pages see [Link](https://help.github.com/categories/github-pages-basics/) and Jekyll (the backend software that runs it) [Link](http://jekyllrb.com/docs/home/) [Link2](https://help.github.com/articles/using-jekyll-with-pages/).
 
 The website theme is based of the _Minimal Mistakes_ theme by Michael Rose [Link](https://mmistakes.github.io/minimal-mistakes/). The sample posts offer good tips on how to add and author posts.
  
