@@ -53,8 +53,26 @@ The script ``deploy_to_master.sh`` (called from the ``source`` branch) will exec
 This will copy the ``/_site`` folder of the ``source`` branch to ``master``.
 
 **Remember: Changes to ``master`` affect the live website**
+### How to add a person to the People page
+First add the person to ``_data/people.yml`` under the appropriate group filling out the appropriate 'fields' (the file has examples). 
+Required 'fields' are
+  * ``first_name`` and ``last_name`` - your name
+  * ``pic`` - filename of a photo of yourself in the ``/img/team/`` folder
+  * ``bio`` - a few line bio (currently not used)
+  * ``social`` - a list of web link with urls (see examples)
 
-### How to add a Publication - Advanced Details
+Second place the person's photo in the ``/img/team/`` folder. 
+This photo should have a 1:1 aspect ratio (otherwise it will be rescaled, which doesn't look so great).
+Note: the image should match the filename specified in the ``pic`` field.
+
+### How to add a Publication
+Add the bibtex of a publication to ``_bibliography/pubs.bib`` (make sure you are on the ``source`` branch). 
+
+Then either:
+  - Add a hyperlink to a pdf copy of the publication using the ``link`` field in the bibtex.
+  - If you want to add link to your code, Add a hyperlink to a your code using the ``code`` field in the bibtex. 
+
+#### How to add a Publication - Advanced Details
 We use the Jekyll Scholar plugin to manage and build our publications page. 
 BibTex formatting is controlled in the ``_config.yml`` file (style) and in the ``_layout/bib.html`` file (url, bibtex popup).
 Layout of the publications page is controlled by ``publications/index.md``. 
@@ -73,5 +91,6 @@ To do
 ### Useful References
 The website is hosted by GitHub. For more details on GitHub Pages see [Link](https://help.github.com/categories/github-pages-basics/) and Jekyll (the backend software that runs it) [Link](http://jekyllrb.com/docs/home/) [Link2](https://help.github.com/articles/using-jekyll-with-pages/).
 
-The website theme is based of the _Minimal Mistakes_ theme by Michael Rose [Link](https://mmistakes.github.io/minimal-mistakes/). The sample posts offer good tips on how to add and author posts.
+The website is based on the [Agency bootstrap theme](http://startbootstrap.com/templates/agency/)
+for more details, read [documentation](http://jekyllrb.com/)
  
